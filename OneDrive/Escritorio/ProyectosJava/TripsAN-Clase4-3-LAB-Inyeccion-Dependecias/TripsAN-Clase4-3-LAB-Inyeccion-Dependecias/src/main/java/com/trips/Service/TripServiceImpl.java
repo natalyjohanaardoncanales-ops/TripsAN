@@ -25,7 +25,7 @@ public class TripServiceImpl implements ITripServices{
     try {
         Trip trip1 = new Trip();
         trip1.setId(1);
-        trip1.setNomTrip("Rapel en Volcatenango");
+        trip1.setNombre("Rapel en Volcatenango");
         trip1.setDescripcion("Hacer rapel en los circuitos de Volcatenango");
         trip1.setFecha(sdf.parse("10-05-2022"));
         trip1.setCosto(5.0);
@@ -34,7 +34,7 @@ public class TripServiceImpl implements ITripServices{
 
         Trip trip2 = new Trip();
         trip2.setId(2);
-        trip2.setNomTrip("Deslizadero en El picnic");
+        trip2.setNombre("Deslizadero en El picnic");
         trip2.setDescripcion("Deslizarte en un divertido tobogan sobre la colina");
         trip2.setFecha(sdf.parse("10-05-2022"));
         trip2.setCosto(5.0);
@@ -43,7 +43,7 @@ public class TripServiceImpl implements ITripServices{
 
         Trip trip3 = new Trip();
         trip3.setId(3);
-        trip3.setNomTrip("Comida y Flores");
+        trip3.setNombre("Comida y Flores");
         trip3.setDescripcion("Disfrutar de un amplio jardin");
         trip3.setFecha(sdf.parse("10-05-2022"));
         trip3.setCosto(1.0);
@@ -52,7 +52,7 @@ public class TripServiceImpl implements ITripServices{
 
         Trip trip4 = new Trip();
         trip4.setId(4);
-        trip4.setNomTrip("Caminatas");
+        trip4.setNombre("Caminatas");
         trip4.setDescripcion("Disfruta hacer senderismo por las montañas chalatecas");
         trip4.setFecha(sdf.parse("01-02-2022"));
         trip4.setCosto(1.0);
